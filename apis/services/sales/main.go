@@ -9,7 +9,7 @@ import (
 
 	"github.com/looksaw/kubernetes_app/foundation/logger"
 )
-
+var build = "develop"
 func main(){
 	var log *logger.Logger
 	events := logger.Events{
